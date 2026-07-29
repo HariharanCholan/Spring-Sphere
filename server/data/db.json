@@ -1,0 +1,276 @@
+{
+  "users": [
+    {
+      "id": "user_artist_1",
+      "username": "artist",
+      "passwordHash": "54211f5625c4a75d0e6c571fd81461df3d2af5322124a6e40012444909f5209d",
+      "displayName": "Vocal Superstar",
+      "role": "artist",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+      "bio": "Legendary local artist."
+    },
+    {
+      "id": "user_listener_1",
+      "username": "listener",
+      "passwordHash": "5e0c169119fbec422ad428d4664620b9a9ee70a590584efc0549e792d202939f",
+      "displayName": "Hariharan",
+      "role": "listener",
+      "avatar": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=150",
+      "bio": "Music enthusiast and playlist curator."
+    },
+    {
+      "id": "user_1781603754702",
+      "username": "iSAI",
+      "passwordHash": "54211f5625c4a75d0e6c571fd81461df3d2af5322124a6e40012444909f5209d",
+      "displayName": "iSAI",
+      "role": "listener",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "bio": "Music listener"
+    },
+    {
+      "id": "user_1781606353726",
+      "username": "iSAI_Abhyankar",
+      "passwordHash": "54211f5625c4a75d0e6c571fd81461df3d2af5322124a6e40012444909f5209d",
+      "displayName": "Sai Abhyankar",
+      "role": "artist",
+      "avatar": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=150",
+      "bio": "New Sing Sphere Artist"
+    },
+    {
+      "id": "user_1783420967546",
+      "username": "HipHopThamizha",
+      "passwordHash": "bd06530fa95aed885d928d0847e294848ec5a7b13cca6a6a17d8beda7cd685c5",
+      "displayName": "Hip Hop Thamizha",
+      "role": "artist",
+      "avatar": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=150",
+      "bio": "New Sing Sphere Artist"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "track_default_1",
+      "title": "Apple Crumble",
+      "artistId": "user_artist_1",
+      "artistName": "Vocal Virtuoso",
+      "genre": "Indie Acoustic",
+      "fileName": "Apple Crumble.flac",
+      "duration": 172,
+      "coverUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=300",
+      "createdAt": "2026-06-16T05:12:42.736Z",
+      "playCount": 5,
+      "isLocalDefault": true,
+      "hasStems": true,
+      "instrumentalUrl": "http://localhost:5000/uploads/Apple_Crumble_instrumental.wav",
+      "vocalsUrl": "http://localhost:5000/uploads/Apple_Crumble_vocals.wav"
+    },
+    {
+      "id": "track_default_2",
+      "title": "Enname Yen Unnala (Katchi Sera)",
+      "artistId": "user_artist_1",
+      "artistName": "Vocal Virtuoso",
+      "genre": "Pop / Folk",
+      "fileName": "Enname Yen Unnala (Katchi Sera).flac",
+      "duration": 215,
+      "coverUrl": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=300",
+      "createdAt": "2026-06-16T05:12:42.736Z",
+      "playCount": 3,
+      "isLocalDefault": true,
+      "hasStems": true,
+      "instrumentalUrl": "http://localhost:5000/uploads/Enname_Yen_Unnala_instrumental.wav",
+      "vocalsUrl": "http://localhost:5000/uploads/Enname_Yen_Unnala_vocals.wav"
+    },
+    {
+      "id": "track_1781609614928",
+      "title": "Stereo SeparaStereo Separation Testtion Test",
+      "artistId": "user_artist_1",
+      "artistName": "Vocal Superstar",
+      "genre": "Chill HipHop",
+      "fileName": "1781609614274-303017464.wav",
+      "duration": 180,
+      "coverUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=300",
+      "createdAt": "2026-06-16T11:33:34.928Z",
+      "playCount": 0,
+      "isLocalDefault": false,
+      "hasStems": true,
+      "instrumentalUrl": "http://localhost:5000/uploads/1781609614274-303017464_instrumental.wav",
+      "vocalsUrl": "http://localhost:5000/uploads/1781609614274-303017464_vocals.wav"
+    },
+    {
+      "id": "track_1781609783981",
+      "title": "Stereo Separation Test",
+      "artistId": "user_artist_1",
+      "artistName": "Vocal Virtuoso",
+      "genre": "Indie Acoustic",
+      "fileName": "1781609783332-698968807.wav",
+      "duration": 180,
+      "coverUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=300",
+      "createdAt": "2026-06-16T11:36:23.981Z",
+      "playCount": 0,
+      "isLocalDefault": false,
+      "hasStems": true,
+      "instrumentalUrl": "http://localhost:5000/uploads/1781609783332-698968807_instrumental.wav",
+      "vocalsUrl": "http://localhost:5000/uploads/1781609783332-698968807_vocals.wav"
+    },
+    {
+      "id": "track_1781610033615",
+      "title": "Katchi Sera",
+      "artistId": "user_1781606353726",
+      "artistName": "Sai Abhyankar",
+      "genre": "Indie Acoustic",
+      "fileName": "1781610032670-315226401.flac",
+      "duration": 180,
+      "coverUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=300",
+      "createdAt": "2026-06-16T11:40:33.615Z",
+      "playCount": 2,
+      "isLocalDefault": false,
+      "hasStems": false,
+      "instrumentalUrl": null,
+      "vocalsUrl": null
+    },
+    {
+      "id": "track_1783421035997",
+      "title": "Yaarumey Vendam",
+      "artistId": "user_1783420967546",
+      "artistName": "Hip Hop Thamizha",
+      "genre": "Indie Acoustic",
+      "fileName": "1783421014476-621715869.wav",
+      "duration": 180,
+      "coverUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=300",
+      "createdAt": "2026-07-07T10:43:55.997Z",
+      "playCount": 1,
+      "isLocalDefault": false,
+      "hasStems": true,
+      "instrumentalUrl": "http://localhost:5000/uploads/1783421014476-621715869_instrumental.wav",
+      "vocalsUrl": "http://localhost:5000/uploads/1783421014476-621715869_vocals.wav"
+    },
+    {
+      "id": "track_1783421773495",
+      "title": "Pogatum Pogatum Po",
+      "artistId": "user_1783420967546",
+      "artistName": "Hip Hop Thamizha",
+      "genre": "Indie Acoustic",
+      "fileName": "1783421740290-838181254.wav",
+      "duration": 180,
+      "coverUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=300",
+      "createdAt": "2026-07-07T10:56:13.495Z",
+      "playCount": 1,
+      "isLocalDefault": false,
+      "hasStems": true,
+      "instrumentalUrl": "http://localhost:5000/uploads/1783421740290-838181254_instrumental.wav",
+      "vocalsUrl": "http://localhost:5000/uploads/1783421740290-838181254_vocals.wav"
+    },
+    {
+      "id": "track_1783423233055",
+      "title": "Aaruyire",
+      "artistId": "user_1783420967546",
+      "artistName": "Hip Hop Thamizha",
+      "genre": "Indie Acoustic",
+      "fileName": "1783423181475-12700212.wav",
+      "duration": 180,
+      "coverUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=300",
+      "createdAt": "2026-07-07T11:20:33.056Z",
+      "playCount": 0,
+      "isLocalDefault": false,
+      "hasStems": true,
+      "instrumentalUrl": "http://localhost:5000/uploads/1783423181475-12700212_instrumental.wav",
+      "vocalsUrl": "http://localhost:5000/uploads/1783423181475-12700212_vocals.wav"
+    }
+  ],
+  "playlists": [
+    {
+      "id": "playlist_1781586877378",
+      "name": "My Hits",
+      "userId": "user_listener_1",
+      "trackIds": [
+        "track_default_1"
+      ],
+      "createdAt": "2026-06-16T05:14:37.378Z"
+    }
+  ],
+  "likes": [
+    {
+      "userId": "user_listener_1",
+      "trackId": "track_1781609783981"
+    },
+    {
+      "userId": "user_listener_1",
+      "trackId": "track_1781609614928"
+    },
+    {
+      "userId": "user_listener_1",
+      "trackId": "track_default_1"
+    }
+  ],
+  "history": [
+    {
+      "userId": "user_artist_1",
+      "trackId": "track_default_1",
+      "playedAt": "2026-06-16T11:01:59.958Z"
+    },
+    {
+      "userId": "user_1781606353726",
+      "trackId": "track_default_1",
+      "playedAt": "2026-06-16T11:02:07.818Z"
+    },
+    {
+      "userId": "user_1781603754702",
+      "trackId": "track_default_1",
+      "playedAt": "2026-06-16T11:02:27.263Z"
+    },
+    {
+      "userId": "user_artist_1",
+      "trackId": "track_1781609614928",
+      "playedAt": "2026-06-16T11:35:47.500Z"
+    },
+    {
+      "userId": "user_1781606353726",
+      "trackId": "track_1781609783981",
+      "playedAt": "2026-06-16T11:39:51.741Z"
+    },
+    {
+      "userId": "user_listener_1",
+      "trackId": "track_1781609783981",
+      "playedAt": "2026-06-16T11:58:33.067Z"
+    },
+    {
+      "userId": "user_listener_1",
+      "trackId": "track_1781609614928",
+      "playedAt": "2026-06-16T11:58:35.211Z"
+    },
+    {
+      "userId": "user_listener_1",
+      "trackId": "track_1781610033615",
+      "playedAt": "2026-07-07T10:06:39.940Z"
+    },
+    {
+      "userId": "user_listener_1",
+      "trackId": "track_default_2",
+      "playedAt": "2026-07-07T10:08:07.541Z"
+    },
+    {
+      "userId": "user_listener_1",
+      "trackId": "track_1783421035997",
+      "playedAt": "2026-07-07T11:11:55.364Z"
+    },
+    {
+      "userId": "user_listener_1",
+      "trackId": "track_default_1",
+      "playedAt": "2026-07-07T11:14:02.578Z"
+    },
+    {
+      "userId": "user_listener_1",
+      "trackId": "track_1783421773495",
+      "playedAt": "2026-07-07T11:19:05.361Z"
+    },
+    {
+      "userId": "user_1783420967546",
+      "trackId": "track_1783421773495",
+      "playedAt": "2026-07-07T11:19:15.440Z"
+    },
+    {
+      "userId": "user_1783420967546",
+      "trackId": "track_1783423233055",
+      "playedAt": "2026-07-07T11:20:38.510Z"
+    }
+  ]
+}

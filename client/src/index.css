@@ -1,0 +1,265 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --font-primary: 'Outfit', sans-serif;
+  --font-secondary: 'Plus Jakarta Sans', sans-serif;
+
+  /* HSL Colors */
+  --bg-base: 240 16% 5%;
+  --bg-surface: 240 16% 9%;
+  --bg-surface-hover: 240 16% 14%;
+  --bg-surface-active: 240 16% 18%;
+
+  --primary: 326 100% 60%;
+  --primary-hover: 326 100% 50%;
+  --primary-rgb: 255, 51, 153;
+
+  --secondary: 262 83% 58%;
+  --secondary-hover: 262 83% 48%;
+  --secondary-rgb: 138, 43, 226;
+
+  --accent: 180 100% 50%;
+  --accent-hover: 180 100% 40%;
+  --accent-rgb: 0, 255, 255;
+
+  --success: 142 76% 45%;
+  --error: 350 100% 60%;
+  --warning: 45 93% 47%;
+
+  --text-main: 0 0% 100%;
+  --text-muted: 240 5% 70%;
+  --text-dim: 240 4% 50%;
+
+  --border-glow: rgba(255, 51, 153, 0.15);
+  --border-muted: rgba(255, 255, 255, 0.08);
+
+  --shadow-neon: 0 0 25px rgba(255, 51, 153, 0.25);
+  --shadow-neon-accent: 0 0 25px rgba(0, 255, 255, 0.25);
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scrollbar-width: thin;
+  scrollbar-color: hsl(var(--bg-surface-active)) hsl(var(--bg-base));
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  background-color: hsl(var(--bg-base));
+  color: hsl(var(--text-main));
+  font-family: var(--font-primary);
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(var(--bg-base));
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--bg-surface-active));
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary) / 0.5);
+}
+
+/* Typography helper utilities */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+p, span, label, input, textarea, button {
+  font-family: var(--font-secondary);
+}
+
+/* Glassmorphism card */
+.glass-panel {
+  background: rgba(15, 15, 25, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-muted);
+  box-shadow: var(--shadow-glass);
+}
+
+.glass-panel-hover:hover {
+  background: rgba(22, 22, 35, 0.8);
+  border-color: hsl(var(--primary) / 0.25);
+  box-shadow: 0 8px 32px 0 rgba(255, 51, 153, 0.05), var(--shadow-glass);
+}
+
+/* Neon utilities */
+.glow-text-primary {
+  text-shadow: 0 0 10px rgba(255, 51, 153, 0.5);
+}
+.glow-text-accent {
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+.glow-btn-primary {
+  background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)));
+  color: white;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-normal);
+  box-shadow: 0 4px 15px rgba(255, 51, 153, 0.3);
+}
+
+.glow-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-neon);
+  opacity: 0.95;
+}
+
+.glow-btn-primary:active {
+  transform: translateY(0);
+}
+
+/* Core layouts */
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Music waveform animation */
+.music-wave {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 40px;
+}
+
+.music-wave-bar {
+  width: 4px;
+  background: linear-gradient(to top, hsl(var(--secondary)), hsl(var(--primary)));
+  border-radius: 2px;
+  animation: bounce 1s ease-in-out infinite alternate;
+}
+
+.music-wave-bar:nth-child(2) { animation-delay: 0.15s; }
+.music-wave-bar:nth-child(3) { animation-delay: 0.3s; }
+.music-wave-bar:nth-child(4) { animation-delay: 0.45s; }
+.music-wave-bar:nth-child(5) { animation-delay: 0.6s; }
+.music-wave-bar:nth-child(6) { animation-delay: 0.1s; }
+.music-wave-bar:nth-child(7) { animation-delay: 0.25s; }
+.music-wave-bar:nth-child(8) { animation-delay: 0.4s; }
+
+@keyframes bounce {
+  0% { height: 10%; }
+  100% { height: 100%; }
+}
+
+/* Form Styling */
+.form-input {
+  width: 100%;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-muted);
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  transition: var(--transition-fast);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: hsl(var(--primary));
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 10px rgba(255, 51, 153, 0.15);
+}
+
+.form-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: hsl(var(--text-muted));
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Background animated glow orbs */
+.glow-orb {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  filter: blur(80px);
+  z-index: 0;
+  opacity: 0.15;
+  pointer-events: none;
+  animation: float-orb 12s ease-in-out infinite alternate;
+}
+
+.glow-orb-primary {
+  background: hsl(var(--primary));
+  top: 10%;
+  left: 15%;
+}
+
+.glow-orb-secondary {
+  background: hsl(var(--secondary));
+  bottom: 15%;
+  right: 15%;
+  animation-delay: 4s;
+}
+
+.glow-orb-accent {
+  background: hsl(var(--accent));
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation-delay: 8s;
+  opacity: 0.08;
+}
+
+@keyframes float-orb {
+  0% { transform: translateY(0) scale(1); }
+  100% { transform: translateY(-30px) scale(1.1); }
+}
+
+/* Custom switch / role toggle */
+.role-toggle-container {
+  display: flex;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-muted);
+  padding: 4px;
+  border-radius: 10px;
+  margin-bottom: 24px;
+}
+
+.role-toggle-btn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  color: hsl(var(--text-muted));
+  font-weight: 600;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.role-toggle-btn.active {
+  background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)));
+  color: white;
+  box-shadow: 0 4px 12px rgba(255, 51, 153, 0.2);
+}
